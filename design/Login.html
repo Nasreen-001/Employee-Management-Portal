@@ -1,0 +1,458 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign In — NexusHR Enterprise Portal</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="dd23d1c599a20510===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#0D9488',
+        'on-accent': '#1D1D1D',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'info': '#0369A1',
+        'on-info': '#FFFFFF',
+        'info-container': '#E0F2FE',
+        'on-info-container': '#0C4A6E',
+        'light-primary': '#002046',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1B365D',
+        'light-on-primary-container': '#D6E3FF',
+        'light-secondary': '#006A61',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#CCFBF1',
+        'light-on-secondary-container': '#005049',
+        'light-tertiary': '#465F88',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#ECF0FF',
+        'light-on-tertiary-container': '#143057',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F4F3F7',
+        'light-on-background': '#1A1B1E',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#DAD9DD',
+        'light-surface-bright': '#FAF9FD',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F8F9FB',
+        'light-surface-container': '#EFEDF1',
+        'light-surface-container-high': '#E9E7EB',
+        'light-surface-container-highest': '#E3E2E6',
+        'light-on-surface': '#1A1B1E',
+        'light-surface-variant': '#E0E2EC',
+        'light-on-surface-variant': '#44474E',
+        'light-outline': '#74777F',
+        'light-outline-variant': '#C4C6CF',
+        'light-inverse-surface': '#2F3033',
+        'light-inverse-on-surface': '#F1F0F4',
+        'light-inverse-primary': '#AEC7F7',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#AEC7F7',
+        'dark-on-primary': '#143057',
+        'dark-primary-container': '#1B365D',
+        'dark-on-primary-container': '#D6E3FF',
+        'dark-secondary': '#6BD8CB',
+        'dark-on-secondary': '#003732',
+        'dark-secondary-container': '#005049',
+        'dark-on-secondary-container': '#CCFBF1',
+        'dark-tertiary': '#93ACDA',
+        'dark-on-tertiary': '#001B3D',
+        'dark-tertiary-container': '#2E476F',
+        'dark-on-tertiary-container': '#ECF0FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#121316',
+        'dark-on-background': '#E3E2E6',
+        'dark-surface': '#1A1B1E',
+        'dark-surface-dim': '#121316',
+        'dark-surface-bright': '#38393C',
+        'dark-surface-container-lowest': '#0D0E11',
+        'dark-surface-container-low': '#1A1B1E',
+        'dark-surface-container': '#1E2022',
+        'dark-surface-container-high': '#292A2D',
+        'dark-surface-container-highest': '#343538',
+        'dark-on-surface': '#E3E2E6',
+        'dark-surface-variant': '#44474E',
+        'dark-on-surface-variant': '#C4C6CF',
+        'dark-outline': '#8E9099',
+        'dark-outline-variant': '#44474E',
+        'dark-inverse-surface': '#E3E2E6',
+        'dark-inverse-on-surface': '#2F3033',
+        'dark-inverse-primary': '#465F88',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '32px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg-mobile': ['22px', { lineHeight: '28px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-sm': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-background text-light-on-surface font-body antialiased">
+  <div class="min-h-screen grid grid-cols-1 lg:grid-cols-12">
+    <!-- Left Enterprise Brand Panel -->
+    <aside class="lg:col-span-5 bg-light-primary text-light-on-primary p-gutter-lg lg:p-gutter-xl flex flex-col justify-between gap-gutter-xl">
+      <div class="flex items-center gap-gutter-sm">
+        <div class="w-10 h-10 rounded bg-light-secondary flex items-center justify-center text-light-on-secondary shrink-0">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">hub</span>
+        </div>
+        <div>
+          <p class="font-headline text-title-lg text-light-on-primary" data-design-text-token="title-lg">NexusHR</p>
+          <p class="font-body text-body-sm text-light-on-primary-container" data-design-text-token="body-sm">Enterprise People Operations</p>
+        </div>
+      </div>
+
+      <div class="flex flex-col gap-gutter-md max-w-md">
+        <span class="inline-flex items-center gap-1.5 self-start px-2.5 py-1 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-sm">
+          <span class="material-symbols-outlined text-[14px]" aria-hidden="true">verified_user</span>
+          <span data-design-text-token="label-sm">SOC 2 Type II · SSO Enabled</span>
+        </span>
+        <h1 class="font-headline text-display-lg-mobile lg:text-display-lg text-light-on-primary text-balance" data-design-text-token="display-lg">
+          Unified workforce operations for modern IT teams.
+        </h1>
+        <p class="font-body text-body-lg text-light-on-primary-container text-pretty" data-design-text-token="body-lg">
+          Manage employee records, daily attendance, leave approvals, and payroll summaries from one secure enterprise workspace.
+        </p>
+
+        <div class="grid grid-cols-3 gap-gutter-md pt-gutter-md border-t border-light-on-primary/15">
+          <div>
+            <p class="font-headline text-headline-sm text-light-on-primary tabular-nums" data-design-text-token="headline-sm">1,248</p>
+            <p class="font-body text-body-sm text-light-on-primary-container" data-design-text-token="body-sm">Active Staff</p>
+          </div>
+          <div>
+            <p class="font-headline text-headline-sm text-light-on-primary tabular-nums" data-design-text-token="headline-sm">98.4%</p>
+            <p class="font-body text-body-sm text-light-on-primary-container" data-design-text-token="body-sm">Attendance</p>
+          </div>
+          <div>
+            <p class="font-headline text-headline-sm text-light-on-primary tabular-nums" data-design-text-token="headline-sm">12</p>
+            <p class="font-body text-body-sm text-light-on-primary-container" data-design-text-token="body-sm">Departments</p>
+          </div>
+        </div>
+      </div>
+
+      <p class="font-body text-body-sm text-light-on-primary-container" data-design-text-token="body-sm">
+        © 2026 NexusHR Technologies Inc. All rights reserved.
+      </p>
+    </aside>
+
+    <!-- Right Authentication Workspace -->
+    <main class="lg:col-span-7 flex items-center justify-center p-gutter-md lg:p-gutter-xl">
+      <div class="w-full max-w-md flex flex-col gap-gutter-lg">
+        <!-- Auth View Switcher (Login / Forgot Password / Reset Password) -->
+        <div class="bg-light-surface-container p-1 rounded grid grid-cols-3 gap-1" role="tablist" aria-label="Authentication views">
+          <button type="button" onclick="switchAuthView(&#39;login&#39;)" id="tab-login" role="tab" aria-selected="true" class="py-2 px-3 rounded font-label text-label-md bg-light-surface text-light-on-surface shadow-sm transition-colors duration-state-change">
+            <span data-design-text-token="label-md">Sign In</span>
+          </button>
+          <button type="button" onclick="switchAuthView(&#39;forgot&#39;)" id="tab-forgot" role="tab" aria-selected="false" class="py-2 px-3 rounded font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+            <span data-design-text-token="label-md">Forgot Password</span>
+          </button>
+          <button type="button" onclick="switchAuthView(&#39;reset&#39;)" id="tab-reset" role="tab" aria-selected="false" class="py-2 px-3 rounded font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+            <span data-design-text-token="label-md">Reset Password</span>
+          </button>
+        </div>
+
+        <!-- Feedback Banner -->
+        <div id="auth-feedback" class="hidden rounded-md p-gutter-md border flex items-start gap-gutter-sm" role="alert">
+          <span id="auth-feedback-icon" class="material-symbols-outlined text-[20px] shrink-0" aria-hidden="true">check_circle</span>
+          <div class="flex-1">
+            <p id="auth-feedback-title" class="font-title text-title-sm" data-design-text-token="title-sm"></p>
+            <p id="auth-feedback-msg" class="font-body text-body-sm mt-0.5" data-design-text-token="body-sm"></p>
+          </div>
+        </div>
+
+        <!-- VIEW 1: LOGIN -->
+        <section id="view-login" class="bg-light-surface border border-light-outline-variant/60 rounded-md p-gutter-lg lg:p-gutter-xl shadow-sm flex flex-col gap-gutter-lg">
+          <div>
+            <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Sign in to NexusHR</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant mt-1" data-design-text-token="body-md">Enter your corporate credentials to access the portal.</p>
+          </div>
+
+          <!-- Role Preview Selector -->
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Sign in as role (Demo)</span>
+            <div class="grid grid-cols-3 gap-gutter-sm">
+              <button type="button" onclick="selectRole(&#39;Admin&#39;)" id="role-Admin" class="role-btn py-2 px-3 rounded border border-light-secondary bg-light-secondary-container text-light-on-secondary-container font-label text-label-md text-center">
+                <span data-design-text-token="label-md">Admin</span>
+              </button>
+              <button type="button" onclick="selectRole(&#39;HR Manager&#39;)" id="role-HR Manager" class="role-btn py-2 px-3 rounded border border-light-outline-variant bg-light-surface text-light-on-surface-variant font-label text-label-md text-center hover:bg-light-surface-container-low">
+                <span data-design-text-token="label-md">HR Manager</span>
+              </button>
+              <button type="button" onclick="selectRole(&#39;Employee&#39;)" id="role-Employee" class="role-btn py-2 px-3 rounded border border-light-outline-variant bg-light-surface text-light-on-surface-variant font-label text-label-md text-center hover:bg-light-surface-container-low">
+                <span data-design-text-token="label-md">Employee</span>
+              </button>
+            </div>
+          </div>
+
+          <form onsubmit="handleLogin(event)" class="flex flex-col gap-gutter-md" novalidate>
+            <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Work Email</span>
+              <div class="relative flex items-center">
+                <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant absolute left-3 pointer-events-none" aria-hidden="true">mail</span>
+                <input id="login-email" type="email" value="priya.nair@nexushr.io" placeholder="name@nexushr.io" required class="w-full rounded border border-light-outline-variant bg-light-surface pl-10 pr-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant/70 focus:border-light-secondary focus:ring-2 focus:ring-light-secondary/20 focus:outline-none">
+              </div>
+              <span id="login-email-error" class="hidden font-body text-body-sm text-light-error" role="alert" data-design-text-token="body-sm">Please enter a valid corporate email address.</span>
+            </label>
+
+            <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="password" class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between">
+                <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Password</span>
+                <button type="button" onclick="switchAuthView(&#39;forgot&#39;)" class="font-label text-label-md text-light-secondary hover:underline">
+                  <span data-design-text-token="label-md">Forgot password?</span>
+                </button>
+              </div>
+              <div class="relative flex items-center">
+                <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant absolute left-3 pointer-events-none" aria-hidden="true">lock</span>
+                <input id="login-password" type="password" value="••••••••••••" required class="w-full rounded border border-light-outline-variant bg-light-surface pl-10 pr-10 py-gutter-sm font-body text-body-md text-light-on-surface focus:border-light-secondary focus:ring-2 focus:ring-light-secondary/20 focus:outline-none">
+                <button type="button" onclick="togglePassword(&#39;login-password&#39;)" aria-label="Toggle password visibility" class="absolute right-3 text-light-on-surface-variant hover:text-light-on-surface">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">visibility</span>
+                </button>
+              </div>
+            </label>
+
+            <div class="flex items-center justify-between">
+              <label class="inline-flex items-center gap-gutter-sm cursor-pointer">
+                <input type="checkbox" checked class="rounded border-light-outline-variant text-light-primary focus:ring-light-secondary">
+                <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Keep me signed in for 14 days</span>
+              </label>
+            </div>
+
+            <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2.5 rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-secondary transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Sign In to Portal</span>
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+            </button>
+          </form>
+
+          <div class="relative flex items-center py-1">
+            <div class="flex-grow border-t border-light-outline-variant/60"></div>
+            <span class="px-3 font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">OR CONTINUE WITH</span>
+            <div class="flex-grow border-t border-light-outline-variant/60"></div>
+          </div>
+
+          <a href="../main-dashboard/MainDashboard.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2.5 rounded bg-light-surface border border-light-outline-variant text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px] text-light-primary" aria-hidden="true">domain</span>
+            <span data-design-text-token="label-lg">Single Sign-On (Okta / Azure AD)</span>
+          </a>
+        </section>
+
+        <!-- VIEW 2: FORGOT PASSWORD -->
+        <section id="view-forgot" class="hidden bg-light-surface border border-light-outline-variant/60 rounded-md p-gutter-lg lg:p-gutter-xl shadow-sm flex flex-col gap-gutter-lg">
+          <div>
+            <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Reset your password</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant mt-1" data-design-text-token="body-md">Enter your work email and we will send a secure verification link.</p>
+          </div>
+
+          <form onsubmit="handleForgot(event)" class="flex flex-col gap-gutter-md">
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Work Email</span>
+              <div class="relative flex items-center">
+                <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant absolute left-3 pointer-events-none" aria-hidden="true">mail</span>
+                <input id="forgot-email" type="email" value="priya.nair@nexushr.io" required class="w-full rounded border border-light-outline-variant bg-light-surface pl-10 pr-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface focus:border-light-secondary focus:ring-2 focus:ring-light-secondary/20 focus:outline-none">
+              </div>
+            </label>
+
+            <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2.5 rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Send Reset Link</span>
+            </button>
+
+            <button type="button" onclick="switchAuthView(&#39;login&#39;)" class="w-full text-center font-label text-label-md text-light-secondary hover:underline">
+              <span data-design-text-token="label-md">Back to Sign In</span>
+            </button>
+          </form>
+        </section>
+
+        <!-- VIEW 3: RESET PASSWORD -->
+        <section id="view-reset" class="hidden bg-light-surface border border-light-outline-variant/60 rounded-md p-gutter-lg lg:p-gutter-xl shadow-sm flex flex-col gap-gutter-lg">
+          <div>
+            <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Create new password</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant mt-1" data-design-text-token="body-md">Choose a strong password with at least 12 characters, including a symbol.</p>
+          </div>
+
+          <form onsubmit="handleReset(event)" class="flex flex-col gap-gutter-md">
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">New Password</span>
+              <input id="reset-pass-1" type="password" value="NexusHR#2026!" required class="w-full rounded border border-light-outline-variant bg-light-surface px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface focus:border-light-secondary focus:ring-2 focus:ring-light-secondary/20 focus:outline-none">
+            </label>
+
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Confirm New Password</span>
+              <input id="reset-pass-2" type="password" value="NexusHR#2026!" required class="w-full rounded border border-light-outline-variant bg-light-surface px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface focus:border-light-secondary focus:ring-2 focus:ring-light-secondary/20 focus:outline-none">
+            </label>
+
+            <div class="bg-light-surface-container-low rounded p-gutter-sm flex flex-col gap-1">
+              <p class="font-label text-label-sm text-success flex items-center gap-1.5" data-design-text-token="label-sm">
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">check_circle</span>
+                Minimum 12 characters, uppercase, number, and special character met
+              </p>
+            </div>
+
+            <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2.5 rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Update Password</span>
+            </button>
+          </form>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <script>
+    function switchAuthView(view) {
+      ['login', 'forgot', 'reset'].forEach(v => {
+        document.getElementById('view-' + v).classList.toggle('hidden', v !== view);
+        const tab = document.getElementById('tab-' + v);
+        if (v === view) {
+          tab.className = 'py-2 px-3 rounded font-label text-label-md bg-light-surface text-light-on-surface shadow-sm transition-colors duration-state-change';
+          tab.setAttribute('aria-selected', 'true');
+        } else {
+          tab.className = 'py-2 px-3 rounded font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change';
+          tab.setAttribute('aria-selected', 'false');
+        }
+      });
+      document.getElementById('auth-feedback').classList.add('hidden');
+    }
+
+    function selectRole(role) {
+      try { localStorage.setItem('nexushr_role', role); } catch (e) {}
+      document.querySelectorAll('.role-btn').forEach(btn => {
+        btn.className = 'role-btn py-2 px-3 rounded border border-light-outline-variant bg-light-surface text-light-on-surface-variant font-label text-label-md text-center hover:bg-light-surface-container-low';
+      });
+      const active = document.getElementById('role-' + role);
+      if (active) {
+        active.className = 'role-btn py-2 px-3 rounded border border-light-secondary bg-light-secondary-container text-light-on-secondary-container font-label text-label-md text-center';
+      }
+      const emailMap = {
+        'Admin': 'priya.nair@nexushr.io',
+        'HR Manager': 'hr.ops@nexushr.io',
+        'Employee': 'elena.rostova@nexushr.io'
+      };
+      document.getElementById('login-email').value = emailMap[role] || 'priya.nair@nexushr.io';
+    }
+
+    function togglePassword(id) {
+      const input = document.getElementById(id);
+      input.type = input.type === 'password' ? 'text' : 'password';
+    }
+
+    function showFeedback(type, title, msg) {
+      const box = document.getElementById('auth-feedback');
+      const icon = document.getElementById('auth-feedback-icon');
+      document.getElementById('auth-feedback-title').textContent = title;
+      document.getElementById('auth-feedback-msg').textContent = msg;
+      box.classList.remove('hidden', 'bg-success-container', 'text-on-success-container', 'border-success/30', 'bg-light-error-container', 'text-light-on-error-container', 'border-light-error/30');
+      if (type === 'success') {
+        box.classList.add('bg-success-container', 'text-on-success-container', 'border-success/30');
+        icon.textContent = 'check_circle';
+      } else {
+        box.classList.add('bg-light-error-container', 'text-light-on-error-container', 'border-light-error/30');
+        icon.textContent = 'error';
+      }
+    }
+
+    function handleLogin(e) {
+      e.preventDefault();
+      const email = document.getElementById('login-email').value.trim();
+      if (!email.includes('@')) {
+        document.getElementById('login-email-error').classList.remove('hidden');
+        showFeedback('error', 'Invalid credentials', 'Please enter a valid corporate email address.');
+        return;
+      }
+      document.getElementById('login-email-error').classList.add('hidden');
+      showFeedback('success', 'Authenticated', 'Redirecting to Main Dashboard...');
+      setTimeout(() => { window.location.href = '../main-dashboard/MainDashboard.html'; }, 500);
+    }
+
+    function handleForgot(e) {
+      e.preventDefault();
+      const email = document.getElementById('forgot-email').value.trim();
+      showFeedback('success', 'Reset link dispatched', 'A password reset link has been sent to ' + email + '.');
+    }
+
+    function handleReset(e) {
+      e.preventDefault();
+      const p1 = document.getElementById('reset-pass-1').value;
+      const p2 = document.getElementById('reset-pass-2').value;
+      if (p1 !== p2) {
+        showFeedback('error', 'Passwords do not match', 'Ensure both password fields match exactly.');
+        return;
+      }
+      showFeedback('success', 'Password updated', 'Your password has been updated. You can now sign in.');
+    }
+  </script>
+
+
+</body></html>
